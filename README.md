@@ -2,51 +2,18 @@
 
 # Odiambo
 
-**Systems thinking · Population Infrastructure · Privacy-aware engineering**
+**Build for the moment after possible.**
 
-We build useful systems for a cognitively fragile future: resilient workflows, privacy-aware tools, and practical prototypes that turn complexity into clarity.
+*Architecting for the Singularity.*
+
+AI systems · Data governance · Reliable agents · Data applications
 
 </div>
 
 ---
 
 <div align="center">
-
-## Why this work matters
-
-The idea is to explore the space where software, systems design, data, and human trust intersect. The goal is not just technical output but to create and share tools that are useful, understandable, and built with tomorrow in view. 
-
-Some of our projects are actively used in clients spaces. These projects include population models and data regions, social organizing metric drivers, AI governance, Regressive governance for agents and various privacy modules. 
-
-</div>
-
----
-
-## Core focus
-
-- Systems thinking for real-world complexity
-- Population dynamics 
-- Privacy-aware engineering and secure-by-default design
-- Physical AI interfacing 
-- AI/ML workflows grounded in clarity, control, and discipline
-- Data-rich systems that remain interpretable and trustworthy
-
----
-
-## 📊 Snapshot
-
-<div align="center">
-
-| Public repositories | Private repositories | Total repositories |
-| :---: | :---: | :---: |
-| **7** | **8** | **15** |
-
-<sub>The public count includes this profile repository. Private repositories are counted here without exposing their names or contents.</sub>
-
-</div>
-
----
-
+  
 ## Lang & Infrastructure 
 
 <div align="center">
@@ -63,37 +30,119 @@ Tools and technologies represented across the public work:
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 </div>
+
+
+/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\//\/\/\/\/
+
+
+[Odiambo](https://odiambo.com/#work) designs and builds AI and data systems for organizations working
+through complex operational challenges. Our work connects systems thinking,
+privacy-aware engineering, and practical implementation.
+
+We work alongside client teams to understand their environment, define the
+problem, and build toward an agreed outcome. The goal is to leave clients
+with systems, documentation, and knowledge they can own and use.
+</div>
+
 ---
 
-## 🌱 Featured work
+## Four paths from idea to implementation
 
-| Project | Focus |
-| --- | --- |
-| [CITA](https://github.com/Odiambo/CITA) | Community intake and participant tracking with React and Supabase |
-| [encry-outcry](https://github.com/Odiambo/encry-outcry) | Privacy-aware log processing, encryption, and audit trails |
-| [odipie](https://github.com/Odiambo/odipie) | Lightweight Python toolkit and template for AI/ML workflows |
-| [TerraTest](https://github.com/Odiambo/TerraTest) | Data-intensive systems and architecture examples |
+### AI Systems
+
+Design and develop AI-enabled systems around a clear use case and operating
+environment. Work may include concept design, local AI, integrations,
+observability, and the deterministic software needed around a model.
+
+**Explore:** [odipie](https://github.com/Odiambo/odipie), a Python toolkit and
+project template for working with optional AI and machine learning
+dependencies.
+
+### Data Governance
+
+Translate data and AI governance into decisions about access, handling,
+protection, and accountability. Work may include governance frameworks,
+policy development, data protection, and implementation planning.
+
+**Explore:** [encry-outcry](https://github.com/Odiambo/encry-outcry), a
+development-stage project exploring encrypted log processing, pattern-based
+redaction, and structured audit logging. Review the repository's documented
+limitations before use.
+
+### Reliable Agents
+
+Design agentic workflows around defined tasks, appropriate permissions,
+verification, and human decision points. Work may include workflow design,
+tool integration, evaluation, and training for the people who operate and
+oversee the system.
+
+The right amount of autonomy depends on the task, the data involved, and the
+consequences of an action.
+
+### Data Application
+
+Build applications and data infrastructure that help teams organize
+information and support decisions. Work may include data-intensive
+applications, analytics, storage integration, and population-focused systems.
+
+**Explore:**
+
+- [CITA](https://github.com/Odiambo/CITA), a React application for participant
+  intake, enrollment, and follow-up workflows.
+- [TerraTest](https://github.com/Odiambo/TerraTest), architecture examples and
+  patterns for data-intensive systems, including participant services and
+  threat intelligence.
 
 ---
 
-## 🤝 What to expect here
+## Snapshot
 
-This Wiki is a living record of active builds, practical experiments, and evolving ideas. It reflects a workflow shaped by:
+<div align="center">
 
-- curiosity without noise
-- systems design without overengineering
-- privacy as a first-class concern
-- prototypes that are honest about what they are
-- work that is useful before it is impressive
+| Public repositories | Private repositories | Total repositories |
+| :---: | :---: | :---: |
+| **7** | **8** | **15** |
 
-If you are interested in resilient systems, privacy-aware engineering, AI tooling, and technical prototypes with a clear purpose, you are in the right place.
+<sub>The public count includes this profile repository. Private repositories are counted here without exposing their names or contents.</sub>
+
+</div>
+
+---
+
+---
+## Featured work
+
+| Project | Area of exploration | Related service path |
+| --- | --- | --- |
+| [odipie](https://github.com/Odiambo/odipie) | Python tooling and templates for AI and machine learning workflows | AI Systems |
+| [encry-outcry](https://github.com/Odiambo/encry-outcry) | Development-stage privacy-aware log processing | Data Governance |
+| [CITA](https://github.com/Odiambo/CITA) | Participant intake and tracking workflows | Data Application |
+| [TerraTest](https://github.com/Odiambo/TerraTest) | Data-intensive architecture examples and patterns | Data Application |
+
+These repositories include prototypes, development work, and architectural
+examples. Check each project's documentation, license, and current limitations
+before adopting or contributing to it.
+
+---
+
+## Work with Odiambo
+
+Have an AI, data governance, agentic workflow, or data application challenge?
+
+Start with a **paid scoping engagement** to define the problem, assess the
+relevant environment, and develop a practical direction for the work. A
+scope can establish the proposed deliverables, dependencies, risks, and
+acceptance criteria for a subsequent project.
+
+[Visit odiambo.com to discuss your project](https://odiambo.com/)
+
+## Follow the work
+
+Explore the repositories, read the documentation, and contribute where a
+project's guidelines invite it. We value clear thinking, useful systems, and
+technical work that is honest about its current stage.
 
 ---
 
 <div align="center">
 
-### Follow the work
-
-Explore the builds, study the prototypes, and engage with the thinking behind the systems.
-
-</div>
